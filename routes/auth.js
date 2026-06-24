@@ -19,6 +19,11 @@ router.post('/register', [
   try {
     const { email, password, first_name, last_name, headline } = req.body;
     
+    const existingUser = await db.oneOrNone('SELECT id FROM users WHERE email = $1', [email]);
+    if (existingUser) {
+      return res.status(400).json({ error: 'Email is already registered' });
+    }
+    
     const hashedPassword = await bcrypt.hash(password, 10);
     
     const user = await db.one(
