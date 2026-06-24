@@ -1,0 +1,39 @@
+{
+  "name": "techsphere-backend",
+  "version": "1.0.0",
+  "description": "TechSphere - LinkedIn Clone Backend",
+  "keywords": [
+    "tech",
+    "social",
+    "community",
+    "networking"
+  ],
+  "license": "ISC",
+  "author": "TechSphere",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "axios": "^1.18.0",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.41.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^1.4.5-lts.1",
+    "multer-storage-cloudinary": "^4.0.0",
+    "pg": "^8.21.0",
+    "pg-promise": "^11.15.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.14"
+  }
+}
